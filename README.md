@@ -26,5 +26,5 @@ I bridge the gap between specialized engineering talent and the teams that need 
 ---
 
 ### 📫 Connect With Me
-- **LinkedIn:** [Add your LinkedIn URL here]
-- **Email:** [Add your email here]
+- **LinkedIn:** [thaveethu-arasan](https://www.linkedin.com/in/thaveethu-arasan-033623220/)
+- **Email:** [Thaveethu.a@primesourcellp.com](mailto:Thaveethu.a@primesourcellp.com)
